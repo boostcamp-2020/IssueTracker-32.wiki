@@ -1,11 +1,6 @@
 <ul>
   <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>HOME</li>
-  <li>CONCEPTS
-    <ul>
-      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/Story'>Story</li>
-      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D'>Task</li>
-    </ul>
-  </li>
+  <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/Story'>STORY</li>
   <li>SPRINT PLANS
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-Week-1'>Week 1</li>
