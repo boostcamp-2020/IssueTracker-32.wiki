@@ -13,6 +13,7 @@
   <li>DOCUMENTS
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/Git-Strategy'>Git Strategy</li>
+      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D'>기능 목록</li>
     </ul>
   </li>
 </ul>
