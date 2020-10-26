@@ -2,7 +2,7 @@
   <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>HOME</li>
   <li>CONCEPTS
     <ul>
-      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D'>Story</li>
+      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/Story'>Story</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D'>Task</li>
     </ul>
   </li>
