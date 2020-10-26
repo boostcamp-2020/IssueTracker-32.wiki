@@ -1,9 +1,8 @@
 Welcome to the IssueTracker-32 wiki!
 
 
-회의록 
+스프린트 계획 회의
 
 
-기획서 분석
+스크럼
 
-Task
