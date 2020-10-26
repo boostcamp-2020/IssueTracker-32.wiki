@@ -3,7 +3,7 @@
   <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/STORY&TASK'>STORY&TASK</li>
   <li>WEEKLY SPRINT PLAN
     <ul>
-      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-Week-1'>Week 1</li>
+      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BWEEKLY-PLAN%5D-Week-1'>Week 1</li>
     </ul>
   </li>
   <li>WEEKLY REVIEW</li>
