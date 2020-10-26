@@ -1,1 +1,1 @@
-[기능 및 작업](https://github.com/boostcamp-2020/IssueTracker-32/wiki/STORY&TASK)
+[기능 및 작업 목록](https://github.com/boostcamp-2020/IssueTracker-32/wiki/STORY&TASK)
