@@ -11,7 +11,7 @@
   </li>
   <li>DOCUMENTS
     <ul>
-      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5B%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-Day-1'>Day 1</li>
+      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/Git-Strategy'>Git Strategy</li>
     </ul>
   </li>
 </ul>
