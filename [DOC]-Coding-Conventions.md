@@ -11,7 +11,7 @@
 2. ESlint 및 Prettier 설정 통일하기
 
 - .eslintrc
-
+`
 module.exports = {
     "parserOptions": {
         "ecmaVersion": 9
@@ -26,9 +26,10 @@ module.exports = {
         "prettier/prettier": "error"
     }
 };
+`
 
 - .prettier
-
+`
 {  
   "singleQuote": true, // " " 대신 ' ' 를 사용
   "semi": true, // 문장 끝에는 ; 를 붙여줌
@@ -37,11 +38,13 @@ module.exports = {
   "trailingComma": "all", // 객체의 마지막 요소 뒤에 , 를 붙여줌
   "printWidth": 80 // 한 줄의 길이가 80을 넘지 않도록 함
 }
+`
 
 - settings.json
-
+`
 {
     ...
     "editor.formatOnSave": true,
     "eslint.autoFixOnSave": true
 }
+`
