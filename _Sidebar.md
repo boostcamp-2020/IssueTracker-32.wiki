@@ -18,6 +18,7 @@
   </li>
   <li>DOCUMENTS
     <ul>
+      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Ground-Rules'>Ground Rules</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Coding-Conventions'>Coding Conventions</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Commit-Conventions'>Commit Conventions</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-API-Reference'>API Reference</li>
