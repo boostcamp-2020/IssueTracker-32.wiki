@@ -12,7 +12,7 @@
 
 - .eslintrc
 
-`\\\
+```
 module.exports = {
     "parserOptions": {
         "ecmaVersion": 9
@@ -27,11 +27,11 @@ module.exports = {
         "prettier/prettier": "error"
     }
 };
-`
+```
 
 - .prettier
 
-`
+```
 {  
 
   "singleQuote": true, // " " 대신 ' ' 를 사용
@@ -47,11 +47,11 @@ module.exports = {
   "printWidth": 80 // 한 줄의 길이가 80을 넘지 않도록 함
 
 }
-`
+```
 
 - settings.json
 
-`
+```
 {
 
     ...
@@ -61,4 +61,4 @@ module.exports = {
     "eslint.autoFixOnSave": true
 
 }
-`
+```
