@@ -25,6 +25,7 @@
   - Issue
   - Label
   - Milestone
+- Swagger 사용해서 documentation
 
 ## Day 5
 - 버그 수정 및 리팩토링
