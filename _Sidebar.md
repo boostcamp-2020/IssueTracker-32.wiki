@@ -16,6 +16,7 @@
   <li>DAILY SCRUM
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-2'>Day 2</li>
+      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-3'>Day 3</li>
     </ul>
   </li>
   <li>DOCUMENTS
