@@ -24,7 +24,8 @@
   },
   "plugins": [ "prettier" ],
   "rules": {
-    "prettier/prettier": "error"
+    "prettier/prettier": "error",
+    "no-console": "off"
   }
 }
 ```
