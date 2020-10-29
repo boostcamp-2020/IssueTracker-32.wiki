@@ -9,12 +9,12 @@
 ### 오늘 할 일
 
 1팀
-- DB 연결 및 Sequelize 설정
-- API 구현 (GitHub 로그인 우선)
-- Swagger로 API 정리
+- [x] DB 연결 및 Sequelize 설정
+- [ ] API 구현 (GitHub 로그인 우선)
+- [ ] Swagger로 API 정리
 
 2팀
-- 프론트엔드 폴더 구조 정하기
-- 로그인 페이지 UI 구현
-- WebPack, Babel 설정
-- GitHub 로그인 구현
+- [ ] 프론트엔드 폴더 구조 정하기
+- [ ] 로그인 페이지 UI 구현
+- [ ] WebPack, Babel 설정
+- [ ] GitHub 로그인 구현
