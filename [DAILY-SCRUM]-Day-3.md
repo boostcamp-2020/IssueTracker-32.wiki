@@ -7,8 +7,8 @@
 <br>
 
 ### 오늘 할 일
-- 자동배포 고민해보기(일단은 shell script?)
-- 폴더 구조 만들기
-- ESLint, Prettier 설정하기
-- WebPack, Babel 설정하기
-- 클라우드 환경 구축하기
+- [ ] 자동배포 고민해보기(일단은 shell script?)
+- [x] 폴더 구조 만들기
+- [x] ESLint, Prettier 설정하기
+- [ ] WebPack, Babel 설정하기
+- [x] 클라우드 환경 구축하기
