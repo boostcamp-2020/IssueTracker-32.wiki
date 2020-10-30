@@ -11,6 +11,11 @@
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BWEEKLY-REVIEW%5D-Week-1'>Week 1</li>
     </ul>
   </li>
+  <li>PEER SESSION
+    <ul>
+      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BPEER-SESSION%5D-Week-1'>Week 1</li>
+    </ul>
+  </li>
   <li>DAILY SCRUM
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-1'>Day 1</li>
