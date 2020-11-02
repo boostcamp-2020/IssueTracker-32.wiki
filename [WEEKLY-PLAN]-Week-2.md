@@ -3,6 +3,10 @@
 1. nginx 프록시 구성 및 express 연결
 2. 컴포넌트 구조 만들기
 
+<br>
+
+### Day 7
+
 FE
 - 컴포넌트 구조 만들기
 - webpack, babel 설정
@@ -16,7 +20,7 @@ BE
 
 <br>
 
-### Day 7
+### Day 8
 
 FE
 - issue 컴포넌트 개발
@@ -27,17 +31,12 @@ BE
 - label 추가, 수정, 삭제, 조회
 - comment 추가, 수정, 삭제, 조회
 
-<br>
-
-### Day 8
-
-BE
-- Image server 구현
 
 <br>
 
 ### Day 9
-- 
+BE
+- Image server 구현
 
 <br>
 
