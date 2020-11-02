@@ -1,5 +1,8 @@
 ### Day 6
 
+1. nginx 프록시 구성 및 express 연결
+2. 컴포넌트 구조 만들기
+
 FE
 - 컴포넌트 구조 만들기
 - webpack, babel 설정
