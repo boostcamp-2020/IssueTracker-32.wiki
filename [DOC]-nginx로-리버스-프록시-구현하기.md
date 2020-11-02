@@ -61,3 +61,5 @@ $ pm2 delete api-dist
 - https://real-dongsoo7.tistory.com/100
 - https://stackoverflow.com/questions/45682278/express-api-backend-receiving-requests-but-not-responding-nginx
 - https://javaexpert.tistory.com/1013
+- https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/
+- https://medium.com/harrythegreat/pm2-node-js-%EC%84%9C%EB%B2%84%EB%A5%BC-%EB%8D%94-%EC%89%BD%EA%B2%8C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0-2-d03f6396139f
