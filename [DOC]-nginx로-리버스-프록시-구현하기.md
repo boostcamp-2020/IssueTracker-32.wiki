@@ -2,8 +2,8 @@
 
 `nginx` 는 정적 파일을 제공해주기 위한 `웹 서버`입니다.
 또한 `nginx` 를 사용하면 `프록시 서버` 역할도 수행할 수 있습니다.
-
 ![nginx](https://files.slack.com/files-pri/T019JFET9H7-F01E5TK957T/image_from_ios.jpg)
+![nginx]()
 
 저희 팀은 빌드된 `react` 프로젝트를 `nginx` 를 통해 제공하고
 기타 `API` 요청은 모두 `nginx` 를 통해 프록시 되도록 구현하고자 합니다.
