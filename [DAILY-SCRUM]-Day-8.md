@@ -16,27 +16,26 @@ BE
 ### 오늘 할 일
 
 1. 로그인 관련
+    - github auth 주소 변경
 
-- github auth 주소 변경
+    BE
+    - jwt 토큰 발급 및 전송
+    - 토큰 검증 미들웨어
 
-BE
-- jwt 토큰 발급 및 전송
-- 토큰 검증 미들웨어
-
-FE
-- jwt 토큰 로컬 저장소에 저장
-- response code에 따른 분기 처리
+    FE
+    - jwt 토큰 로컬 저장소에 저장
+    - response code에 따른 분기 처리
 
 2. API 설계
 
-- swagger로 api 설계
+    - swagger로 api 설계
 
 3. 추가 작업
 
-FE
-- context api 사용해서 상태 관리
-- issue 생성, 수정, 목록, 상세 조회 컴포넌트 개발
+    FE
+    - context api 사용해서 상태 관리
+    - issue 생성, 수정, 목록, 상세 조회 컴포넌트 개발
 
-BE
-- issue 생성, 수정, 목록, 상세 조회 api
-  - comment api까지 구현해야 함
+    BE
+    - issue 생성, 수정, 목록, 상세 조회 api
+    - comment api까지 구현해야 함
