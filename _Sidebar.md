@@ -25,6 +25,8 @@
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-4'>Day 4</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-5'>Day 5</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-6'>Day 6</li>
+      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-7'>Day 7</li>
+      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-8'>Day 8</li>
     </ul>
   </li>
   <li>DOCUMENTS
