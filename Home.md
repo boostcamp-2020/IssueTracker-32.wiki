@@ -25,6 +25,7 @@
 - [서버에서 필터링? 클라이언트에서 필터링?](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-%ED%95%84%ED%84%B0%EB%A7%81%3F-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%97%90%EC%84%9C-%ED%95%84%ED%84%B0%EB%A7%81%3F)
 - [DB 서버 분리해야 할까?](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-DB-%EC%84%9C%EB%B2%84-%EB%B6%84%EB%A6%AC%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C%3F)
 - [NGINX로 리버스 프록시로 구현하기](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-nginx%EB%A1%9C-%EB%A6%AC%EB%B2%84%EC%8A%A4-%ED%94%84%EB%A1%9D%EC%8B%9C-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
+- [OAuth AJAX 요청에 대한 브라우저에서의 CORS 해결 과정](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-OAuth-AJAX-%EC%9A%94%EC%B2%AD%EC%97%90-%EB%8C%80%ED%95%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90%EC%84%9C%EC%9D%98-CORS-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
 
 <br>
 
