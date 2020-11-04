@@ -40,7 +40,7 @@
   </details>
   </details>
   <details>
-  <summary>📜 DOCUMENTS</summary>
+  <summary>📜 <b>DOCUMENTS</b></summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Ground-Rules'>Ground Rules</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Branch-Rules'>Branch Rules</li>
