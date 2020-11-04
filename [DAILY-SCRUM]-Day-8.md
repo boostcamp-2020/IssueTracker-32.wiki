@@ -16,6 +16,7 @@ BE
 ### 오늘 할 일
 
 1. 로그인 관련
+
 - github auth 주소 변경
 
 BE
@@ -27,6 +28,7 @@ FE
 - response code에 따른 분기 처리
 
 2. API 설계
+
 - swagger로 api 설계
 
 3. 추가 작업
