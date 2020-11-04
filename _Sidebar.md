@@ -1,7 +1,12 @@
 <ul>
+  <details>
+  <summary>HOME</summary>
   <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>HOME</li>
+  </details>
+  <details>
+  <summary>STORY & TASKS</summary>
   <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/STORY&TASK'>STORY&TASK</li>
-  <br />
+  </details>
   <details>
     <summary>WEEKLY SPRINT PLAN</summary>
     <ul>
