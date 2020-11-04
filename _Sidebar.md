@@ -1,6 +1,6 @@
 <ul>
   <details>
-  <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>🏡 <b>HOME</b></summary>
+  <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>🏡 HOME</summary>
   </details>
   <details>
   <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/STORY&TASK'>📒 <b>STORY & TASKS</b></summary>
@@ -40,7 +40,7 @@
   </details>
   </details>
   <details>
-  <summary>DOCUMENTS</summary>
+  <summary>📜 DOCUMENTS</summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Ground-Rules'>Ground Rules</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Branch-Rules'>Branch Rules</li>
