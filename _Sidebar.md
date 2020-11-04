@@ -1,5 +1,3 @@
-<h1>32 팀 WiKi 저장소</h1>
-
 <ul>
   <details>
   <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>🏡 HOME</summary>
@@ -28,7 +26,7 @@
   </details>
   <detail>
   <details>
-  <summary>DAILY SCRUM</summary>
+  <summary>📆 DAILY SCRUM</summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-1'>Day 1</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-2'>Day 2</li>
