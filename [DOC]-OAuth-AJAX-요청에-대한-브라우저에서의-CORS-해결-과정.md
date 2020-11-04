@@ -12,7 +12,7 @@
 
 2. query string 사용하기. 
 <p> 또 다른 방법은 `callback URL` 의 `params` 에 토큰 값을 저장한 뒤 
-클라이언트에서 `query string` 을 통해 추출하는 방식을 사용하는 것입니다. </p>
+클라이언트에서 `query-string` 을 통해 추출하는 방식을 사용하는 것입니다. </p>
 
 `react-router-dom` 과 함께 사용하면 됩니다 😄
 
