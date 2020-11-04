@@ -1,12 +1,12 @@
 <ul>
   <details>
-  <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>HOME</summary>
+  <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>🏡 HOME</summary>
   </details>
   <details>
-  <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/STORY&TASK'>STORY & TASKS</summary>
+  <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/STORY&TASK'>📒 STORY & TASKS</summary>
   </details>
   <details>
-    <summary>WEEKLY SPRINT PLAN</summary>
+    <summary>🏃‍♂️ WEEKLY SPRINT PLAN</summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BWEEKLY-PLAN%5D-Week-1'>Week 1</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BWEEKLY-PLAN%5D-Week-2'>Week 2</li>
