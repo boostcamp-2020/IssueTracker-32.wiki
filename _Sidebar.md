@@ -1,3 +1,5 @@
+<h1>32 팀 WiKi 저장소</h1>
+
 <ul>
   <details>
   <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>🏡 HOME</summary>
