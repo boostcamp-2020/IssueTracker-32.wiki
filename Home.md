@@ -26,7 +26,7 @@
 - [DB 서버 분리해야 할까?](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-DB-%EC%84%9C%EB%B2%84-%EB%B6%84%EB%A6%AC%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C%3F)
 - [NGINX로 리버스 프록시로 구현하기](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-nginx%EB%A1%9C-%EB%A6%AC%EB%B2%84%EC%8A%A4-%ED%94%84%EB%A1%9D%EC%8B%9C-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 - [OAuth AJAX 요청에 대한 브라우저에서의 CORS 해결 과정](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-OAuth-AJAX-%EC%9A%94%EC%B2%AD%EC%97%90-%EB%8C%80%ED%95%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90%EC%84%9C%EC%9D%98-CORS-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
-- [API 설계 과정에서의 고민들](https://github.com/boostcamp-2020/IssueTracker-32/wiki/API-%EC%84%A4%EA%B3%84-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C%EC%9D%98-%EA%B3%A0%EB%AF%BC%EB%93%A4)
+- [API 설계 과정에서의 고민들](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-API-설계-과정에서의-고민들)
 <br>
 
 ## 📅 데일리 스크럼 
