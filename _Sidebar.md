@@ -13,13 +13,13 @@
     </ul>
   </details>  
   <details>
-  <summary>WEEKLY REVIEW</summary>
+  <summary>🥇 WEEKLY REVIEW</summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BWEEKLY-REVIEW%5D-Week-1'>Week 1</li>
     </ul>
   </details>
   <details>
-  <summary>PEER SESSION</summary>
+  <summary>✨ PEER SESSION</summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BPEER-SESSION%5D-Week-1'>Week 1</li>
     </ul>
