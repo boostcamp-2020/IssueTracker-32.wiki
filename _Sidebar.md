@@ -58,8 +58,6 @@
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-API-Reference'>API Reference</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-API-Documentation'>API Documentation</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-ERD-&-DB-Schema'>ERD & DB Schema</li>
-      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-%EA%B3%A0%EB%AF%BCs'>고민s</li>
-      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-nginx%EB%A1%9C-%EB%A6%AC%EB%B2%84%EC%8A%A4-%ED%94%84%EB%A1%9D%EC%8B%9C-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0'>nginx로 리버스 프록시 구현하기</li>
     </ul>
    </p>
   </details>
