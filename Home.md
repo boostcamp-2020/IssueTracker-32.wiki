@@ -22,6 +22,7 @@
 <br>
 
 ## 💾 기술 공유
+- [클라이언트에서 필터링? 서버에서 필터링?](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-%ED%95%84%ED%84%B0%EB%A7%81%3F-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%97%90%EC%84%9C-%ED%95%84%ED%84%B0%EB%A7%81%3F)
 - [NGINX로 리버스 프록시로 구현하기](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-nginx%EB%A1%9C-%EB%A6%AC%EB%B2%84%EC%8A%A4-%ED%94%84%EB%A1%9D%EC%8B%9C-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 
 <br>
