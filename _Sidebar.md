@@ -26,7 +26,7 @@
   </details>
   <detail>
   <details>
-  <summary>📆 DAILY SCRUM</summary>
+  <summary>📆 <b>DAILY SCRUM</b></summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-1'>Day 1</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-2'>Day 2</li>
