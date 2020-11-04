@@ -1,7 +1,6 @@
 <ul>
   <details>
-  <summary>HOME</summary>
-  <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>HOME</li>
+  <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>HOME</summary>
   </details>
   <details>
   <summary>STORY & TASKS</summary>
