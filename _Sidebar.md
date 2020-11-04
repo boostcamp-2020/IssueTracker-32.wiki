@@ -3,7 +3,7 @@
   <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>🏡 HOME</summary>
   </details>
   <details>
-  <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/STORY&TASK'>📒 STORY & TASKS</summary>
+  <summary><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/STORY&TASK'>📒 <b>STORY & TASKS</b></summary>
   </details>
   <details>
     <summary>🏃‍♂️ WEEKLY SPRINT PLAN</summary>
