@@ -1,23 +1,28 @@
 <ul>
   <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki'>HOME</li>
   <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/STORY&TASK'>STORY&TASK</li>
-  <li>WEEKLY SPRINT PLAN
+  <details>
+    <summary>WEEKLY SPRINT PLAN</summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BWEEKLY-PLAN%5D-Week-1'>Week 1</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BWEEKLY-PLAN%5D-Week-2'>Week 2</li>
     </ul>
-  </li>
-  <li>WEEKLY REVIEW
+  </details>  
+  <details>
+  <summary>WEEKLY REVIEW</summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BWEEKLY-REVIEW%5D-Week-1'>Week 1</li>
     </ul>
-  </li>
-  <li>PEER SESSION
+  </details>
+  <details>
+  <summary>PEER SESSION</summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BPEER-SESSION%5D-Week-1'>Week 1</li>
     </ul>
-  </li>
-  <li>DAILY SCRUM
+  </details>
+  <detail>
+  <details>
+  <summary>DAILY SCRUM</summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-1'>Day 1</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-2'>Day 2</li>
@@ -28,8 +33,10 @@
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-7'>Day 7</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDAILY-SCRUM%5D-Day-8'>Day 8</li>
     </ul>
-  </li>
-  <li>DOCUMENTS
+  </details>
+  </details>
+  <details>
+  <summary>DOCUMENTS</summary>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Ground-Rules'>Ground Rules</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Branch-Rules'>Branch Rules</li>
@@ -40,5 +47,5 @@
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-%EA%B3%A0%EB%AF%BCs'>고민s</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-nginx%EB%A1%9C-%EB%A6%AC%EB%B2%84%EC%8A%A4-%ED%94%84%EB%A1%9D%EC%8B%9C-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0'>nginx로 리버스 프록시 구현하기</li>
     </ul>
-  </li>
+  </details>
 </ul>
