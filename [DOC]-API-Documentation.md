@@ -74,17 +74,54 @@
 {
     "data": [
         {
-            "_id": 1,
-            "is_open": 1,
-            "title": "이슈 제목",
-            "author_id": 1,
-            "author_github_id": "JuHyeon-Lee"
+            "id": 1,
+            "is_open": true,
+            "title": "test issue 1",
+            "createdAt": "2020-11-05T08:48:29.000Z",
+            "updatedAt": "2020-11-05T08:48:29.000Z",
             "milestone_id": 1,
-            "milestone_title": "WEEK1",
-            "created_at": "2017-02-27T10:03:30.212Z",
-            "updated_at": "2017-02-27T10:03:30.212Z"
+            "author_id": 1,
+            "user": {
+                "github_id": "JuHyeon-Lee"
+            },
+            "milestone": {
+                "title": "WEEK 1"
+            },
+            "labels": [
+                {
+                    "id": 1,
+                    "name": "API",
+                    "color": "#000000"
+                },
+                {
+                    "id": 2,
+                    "name": "Feature",
+                    "color": "#FFFFFF"
+                }
+            ]
         },
-        ...
+        {
+            "id": 2,
+            "is_open": true,
+            "title": "test issue 2",
+            "createdAt": "2020-11-05T08:48:29.000Z",
+            "updatedAt": "2020-11-05T08:48:29.000Z",
+            "milestone_id": 2,
+            "author_id": 2,
+            "user": {
+                "github_id": "meinewq"
+            },
+            "milestone": {
+                "title": "WEEK 2"
+            },
+            "labels": [
+                {
+                    "id": 1,
+                    "name": "API",
+                    "color": "#000000"
+                }
+            ]
+        }
     ]
 }
 ```
