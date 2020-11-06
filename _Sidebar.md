@@ -19,6 +19,7 @@
    <p>
     <ul>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BWEEKLY-REVIEW%5D-Week-1'>Week 1</li>
+      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BWEEKLY-REVIEW%5D-Week-2'>Week 2</li>
     </ul>
    </p>
   </details>
