@@ -8,12 +8,6 @@
 
 <br>
 
-## 🚀 배포 서버
-
-[Click!](http://101.101.217.169/)
-
-<br>
-
 ## 🕛 규칙
 
 - [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Ground-Rules)
