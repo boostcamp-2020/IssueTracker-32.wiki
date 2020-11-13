@@ -1,4 +1,4 @@
-# 📚 API 명세서
+# 📚 API Design
 
 
 ## 😸 GitHub OAuth API
