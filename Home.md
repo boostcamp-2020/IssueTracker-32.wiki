@@ -20,7 +20,7 @@
 ## 📄 기획서
 
 - [ERD & Schema](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-ERD-&-DB-Schema)
-- [API Reference](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-API-Reference)
+- [API Design](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-API-Design)
 - [API Documentation](https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-API-Documentation)
 
 <br>
