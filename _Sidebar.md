@@ -67,9 +67,9 @@
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Branch-Rules'>Branch Rules</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Coding-Conventions'>Coding Conventions</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-Commit-Conventions'>Commit Conventions</li>
+      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-ERD-&-DB-Schema'>ERD & DB Schema</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-API-Reference'>API Reference</li>
       <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-API-Documentation'>API Documentation</li>
-      <li><a href='https://github.com/boostcamp-2020/IssueTracker-32/wiki/%5BDOC%5D-ERD-&-DB-Schema'>ERD & DB Schema</li>
     </ul>
    </p>
   </details>
